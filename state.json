@@ -215,6 +215,7 @@
     "div_rosters": {
       "16842": {
         "6": "Peter Tran / Richard Fillman",
+        "7": "Phil Hofman / Ian Saathoff",
         "22": "Ryan Kimura / Chris Neibert",
         "4": "Peter Hsu / Blair Woodring",
         "8": "Tyler Galdes / Kurt Huston",
@@ -224,7 +225,6 @@
         "2": "Ryan Magill / Derek Chung",
         "3": "David Chavez / Daniel Rice",
         "5": "Austin Schmidt / Joaquin Cielo",
-        "7": "Phil Hofman / Ian Saathoff",
         "9": "William Fan / Muzamal Jamal",
         "10": "Kamil Popiela / Tyler Steudel",
         "11": "Umar Hassan / Tyler DeBerry",
@@ -291,6 +291,7 @@
       "16842": {
         "6": "Peter Tran / Richard Fillman",
         "7": "Phil Hofman / Ian Saathoff",
+        "10": "Kamil Popiela / Tyler Steudel",
         "22": "Ryan Kimura / Chris Neibert",
         "4": "Peter Hsu / Blair Woodring",
         "8": "Tyler Galdes / Kurt Huston",
@@ -301,7 +302,6 @@
         "3": "David Chavez / Daniel Rice",
         "5": "Austin Schmidt / Joaquin Cielo",
         "9": "William Fan / Muzamal Jamal",
-        "10": "Kamil Popiela / Tyler Steudel",
         "11": "Umar Hassan / Tyler DeBerry",
         "12": "Spencer Neumann / Stone Werner",
         "13": "Ari Aframian / Eli Aframian",
@@ -342,8 +342,8 @@
         "25": "Zenya Hunter / Grace Lieb"
       },
       "16844": {
-        "1": "Colin Troughton / Grant Nolan Linford",
         "2": "Zane Middaugh / Michael Shahidi",
+        "1": "Colin Troughton / Grant Nolan Linford",
         "3": "John Graybill / Jos\u00e9 Zavala",
         "4": "Samuel Hoffman-Kipp / Szymon Tralka",
         "5": "Nik Shaw / River Reyes",
