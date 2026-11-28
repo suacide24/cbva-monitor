@@ -214,6 +214,7 @@
     },
     "div_rosters": {
       "16842": {
+        "5": "Austin Schmidt / Joaquin Cielo",
         "6": "Peter Tran / Richard Fillman",
         "7": "Phil Hofman / Ian Saathoff",
         "10": "Kamil Popiela / Tyler Steudel",
@@ -225,7 +226,6 @@
         "1": "Mateo Scheidt / Jeran Bruce",
         "2": "Ryan Magill / Derek Chung",
         "3": "David Chavez / Daniel Rice",
-        "5": "Austin Schmidt / Joaquin Cielo",
         "9": "William Fan / Muzamal Jamal",
         "11": "Umar Hassan / Tyler DeBerry",
         "12": "Spencer Neumann / Stone Werner",
@@ -240,17 +240,17 @@
         "24": "Dean Dugan / Dylan Mariano"
       },
       "16843": {
+        "3": "Angela Auer / Esther Cho",
+        "9": "Anna Martell / Hannah Fried",
+        "10": "Jenn Henderson / Michelle Cammayo",
         "21": "Angela Fales / True McCullough",
         "1": "Clara Hopkins / Allie Marino",
         "2": "Hannah Lockhart / Ariel Safai",
-        "3": "Angela Auer / Esther Cho",
         "4": "Thera Steele / Lucialba Buzzelli",
         "5": "Amie Garcia / Sjuzanna Hacatrjana",
         "6": "Kaeley KJ Johnston / Stella Winge",
         "7": "Calista Chou / Alexis Malakhova",
         "8": "Julia Morales / Cathryn Cheek",
-        "9": "Anna Martell / Hannah Fried",
-        "10": "Jenn Henderson / Michelle Cammayo",
         "11": "Luisa Nguyen / Sumaiya Islam",
         "12": "McKenna Teltscher / Sarah Razo",
         "13": "Caitlin Stapp / Haley Lao",
@@ -267,21 +267,21 @@
         "25": "Zenya Hunter / Grace Lieb"
       },
       "16844": {
+        "5": "Nik Shaw / River Reyes",
         "11": "Matthew Hidinger / William Hidinger",
+        "12": "Joe Lisicky / Logan Spahitz",
+        "15": "Brendan Lynch / Ian Spetner",
         "1": "Colin Troughton / Grant Nolan Linford",
         "2": "Zane Middaugh / Michael Shahidi",
         "3": "John Graybill / Jos\u00e9 Zavala",
         "4": "Samuel Hoffman-Kipp / Szymon Tralka",
-        "5": "Nik Shaw / River Reyes",
         "6": "John Frank / Eric Shallal-Ayzin",
         "7": "Justin Voeller / Derek Jacobsma",
         "8": "Matthew Hamm / Tyler Hamm",
         "9": "Cameron Lapuaho / Christopher Buckel",
         "10": "Eduardo Mota / Bailey Gripenstraw",
-        "12": "Joe Lisicky / Logan Spahitz",
         "13": "Samuel Kaseff / Sergei Nikiforov",
         "14": "Jake Breeler / Luke Novey",
-        "15": "Brendan Lynch / Ian Spetner",
         "16": "Adam Ernst / Justin Justice",
         "17": "Alex Stas / Mark Dykovchenko",
         "18": "Brian Hom / Macklin Harrington",
@@ -289,6 +289,7 @@
         "20": "Joe Simmons / Matt Iamaleava"
       },
       "16842": {
+        "2": "Ryan Magill / Derek Chung",
         "5": "Austin Schmidt / Joaquin Cielo",
         "6": "Peter Tran / Richard Fillman",
         "7": "Phil Hofman / Ian Saathoff",
@@ -299,7 +300,6 @@
         "17": "James Faria / Bryan Ronsayro",
         "23": "Daniel Kim / Charlie Styrbicki",
         "1": "Mateo Scheidt / Jeran Bruce",
-        "2": "Ryan Magill / Derek Chung",
         "3": "David Chavez / Daniel Rice",
         "9": "William Fan / Muzamal Jamal",
         "11": "Umar Hassan / Tyler DeBerry",
@@ -315,6 +315,7 @@
         "24": "Dean Dugan / Dylan Mariano"
       },
       "16843": {
+        "7": "Calista Chou / Alexis Malakhova",
         "3": "Angela Auer / Esther Cho",
         "9": "Anna Martell / Hannah Fried",
         "10": "Jenn Henderson / Michelle Cammayo",
@@ -324,7 +325,6 @@
         "4": "Thera Steele / Lucialba Buzzelli",
         "5": "Amie Garcia / Sjuzanna Hacatrjana",
         "6": "Kaeley KJ Johnston / Stella Winge",
-        "7": "Calista Chou / Alexis Malakhova",
         "8": "Julia Morales / Cathryn Cheek",
         "11": "Luisa Nguyen / Sumaiya Islam",
         "12": "McKenna Teltscher / Sarah Razo",
@@ -342,12 +342,12 @@
         "25": "Zenya Hunter / Grace Lieb"
       },
       "16844": {
+        "2": "Zane Middaugh / Michael Shahidi",
         "5": "Nik Shaw / River Reyes",
         "11": "Matthew Hidinger / William Hidinger",
         "12": "Joe Lisicky / Logan Spahitz",
         "15": "Brendan Lynch / Ian Spetner",
         "1": "Colin Troughton / Grant Nolan Linford",
-        "2": "Zane Middaugh / Michael Shahidi",
         "3": "John Graybill / Jos\u00e9 Zavala",
         "4": "Samuel Hoffman-Kipp / Szymon Tralka",
         "6": "John Frank / Eric Shallal-Ayzin",
