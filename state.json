@@ -214,6 +214,7 @@
     },
     "div_rosters": {
       "16842": {
+        "6": "Peter Tran / Richard Fillman",
         "22": "Ryan Kimura / Chris Neibert",
         "4": "Peter Hsu / Blair Woodring",
         "8": "Tyler Galdes / Kurt Huston",
@@ -223,7 +224,6 @@
         "2": "Ryan Magill / Derek Chung",
         "3": "David Chavez / Daniel Rice",
         "5": "Austin Schmidt / Joaquin Cielo",
-        "6": "Peter Tran / Richard Fillman",
         "7": "Phil Hofman / Ian Saathoff",
         "9": "William Fan / Muzamal Jamal",
         "10": "Kamil Popiela / Tyler Steudel",
@@ -290,6 +290,7 @@
       },
       "16842": {
         "6": "Peter Tran / Richard Fillman",
+        "7": "Phil Hofman / Ian Saathoff",
         "22": "Ryan Kimura / Chris Neibert",
         "4": "Peter Hsu / Blair Woodring",
         "8": "Tyler Galdes / Kurt Huston",
@@ -299,7 +300,6 @@
         "2": "Ryan Magill / Derek Chung",
         "3": "David Chavez / Daniel Rice",
         "5": "Austin Schmidt / Joaquin Cielo",
-        "7": "Phil Hofman / Ian Saathoff",
         "9": "William Fan / Muzamal Jamal",
         "10": "Kamil Popiela / Tyler Steudel",
         "11": "Umar Hassan / Tyler DeBerry",
