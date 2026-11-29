@@ -192,7 +192,8 @@
     "date": "2026-11-28",
     "notified": {
       "rsua95@gmail.com": [
-        "Jacklyn Smith"
+        "Jacklyn Smith",
+        "Selina Chhay"
       ]
     },
     "playing": {
@@ -209,6 +210,21 @@
         "team_seed": 7,
         "team_id": 137723,
         "match_team_id": 231610,
+        "finish": null
+      },
+      "Selina Chhay": {
+        "player_name": "Selina Chhay",
+        "profile_id": 61233,
+        "tournament_id": 4773,
+        "tournament_name": "Ocean Park",
+        "venue": "Ocean Park, Santa Monica",
+        "division": "Women's B",
+        "division_id": 16853,
+        "partner": "Yesenia Jacobo",
+        "partner_id": 61191,
+        "team_seed": 5,
+        "team_id": 137238,
+        "match_team_id": 231426,
         "finish": null
       }
     },
@@ -563,6 +579,28 @@
         "2": "Pouya Payan / Aku Payan",
         "3": "Brian Christensen / Dane Christensen"
       },
+      "16853": {
+        "1": "Caitlin Stapp / Haley Lao",
+        "2": "Jaye Meyer / Adriana Termaat-Matthews",
+        "3": "Harper Chrabaszcz / Caitlin Hammond",
+        "4": "Donovan Enriquez / Taylor Sherman",
+        "5": "Yesenia Jacobo / Selina Chhay",
+        "6": "Hannah Weitzenfeld / Maxine Cunningham",
+        "7": "Katharina Schmidt / Kelly Evans",
+        "8": "Alona Kuzmytska / Anastassiya Goryacheva",
+        "9": "Lindsay Levine / Hannah Bender",
+        "10": "Sarah Razo / Sofia Endzhievskaya",
+        "11": "Colleen Long / Rebecca Cordero",
+        "12": "Allison Hidinger / Ashtyn Huber",
+        "13": "Amy Clark / Perrin York",
+        "14": "Carla Manieri / Ligia Costa de Alencar Amaral Muniz Costa",
+        "15": "Olga Plaksina / Alexandra Nekrasova",
+        "16": "Anna Braff / Torcia Lee",
+        "17": "Kalyna Lewus / Jaedyn Gonzalez",
+        "18": "Carol Thach / Christina Zins",
+        "19": "Camila Wilson / Natalia Honchar",
+        "20": "Jackie Baza / Aleesha Garcia"
+      },
       "16854": {
         "1": "Noah O\u2019Clancy / Jake Breeler",
         "2": "Wes Furuta / Jesse Pickard",
@@ -621,6 +659,11 @@
         "fingerprint": "[]",
         "records": [],
         "last_updated": "2026-11-28T15:02:41.881730"
+      },
+      "Selina Chhay": {
+        "fingerprint": "[]",
+        "records": [],
+        "last_updated": "2026-11-29T02:57:43.747746"
       }
     }
   },
