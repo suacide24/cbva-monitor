@@ -533,20 +533,8 @@
         "last_updated": "2026-11-29T09:09:03.742493"
       },
       "Selina Chhay": {
-        "fingerprint": "[[67520, \"completed\", \"17-21\", false]]",
+        "fingerprint": "[[67520, \"completed\", \"17-21\", false], [67522, \"completed\", \"21-13\", true]]",
         "records": [
-          {
-            "phase": "pool",
-            "pool_name": "3",
-            "round": null,
-            "match_no": 5,
-            "status": "scheduled",
-            "score": "",
-            "opp_seed": 14,
-            "won": null,
-            "court": null,
-            "match_id": 67522
-          },
           {
             "phase": "pool",
             "pool_name": "3",
@@ -582,11 +570,23 @@
             "won": false,
             "court": null,
             "match_id": 67520
+          },
+          {
+            "phase": "pool",
+            "pool_name": "3",
+            "round": null,
+            "match_no": 5,
+            "status": "completed",
+            "score": "21-13",
+            "opp_seed": 14,
+            "won": true,
+            "court": null,
+            "match_id": 67522
           }
         ],
-        "last_updated": "2026-11-29T18:31:14.156107",
+        "last_updated": "2026-11-29T19:31:23.506713",
         "tg_msgs": {
-          "-1003983050734": 107
+          "-1003983050734": 108
         }
       }
     }
