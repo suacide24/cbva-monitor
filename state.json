@@ -533,9 +533,61 @@
         "last_updated": "2026-11-29T09:09:03.742493"
       },
       "Selina Chhay": {
-        "fingerprint": "[]",
-        "records": [],
-        "last_updated": "2026-11-29T09:09:05.426079"
+        "fingerprint": "[[67520, \"completed\", \"17-21\", false]]",
+        "records": [
+          {
+            "phase": "pool",
+            "pool_name": "3",
+            "round": null,
+            "match_no": 5,
+            "status": "scheduled",
+            "score": "",
+            "opp_seed": 14,
+            "won": null,
+            "court": null,
+            "match_id": 67522
+          },
+          {
+            "phase": "pool",
+            "pool_name": "3",
+            "round": null,
+            "match_no": 7,
+            "status": "scheduled",
+            "score": "",
+            "opp_seed": 11,
+            "won": null,
+            "court": null,
+            "match_id": 67524
+          },
+          {
+            "phase": "pool",
+            "pool_name": "3",
+            "round": null,
+            "match_no": 9,
+            "status": "scheduled",
+            "score": "",
+            "opp_seed": 3,
+            "won": null,
+            "court": null,
+            "match_id": 67526
+          },
+          {
+            "phase": "pool",
+            "pool_name": "3",
+            "round": null,
+            "match_no": 3,
+            "status": "completed",
+            "score": "17-21",
+            "opp_seed": 19,
+            "won": false,
+            "court": null,
+            "match_id": 67520
+          }
+        ],
+        "last_updated": "2026-11-29T18:31:14.156107",
+        "tg_msgs": {
+          "-1003983050734": 107
+        }
       }
     }
   },
