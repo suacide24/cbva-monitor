@@ -225,7 +225,7 @@
         "team_seed": 6,
         "team_id": 137238,
         "match_team_id": 231426,
-        "finish": null
+        "finish": 13
       }
     },
     "div_rosters": {
@@ -326,6 +326,8 @@
         "20": "Jackie Baza / Aleesha Garcia"
       },
       "16854": {
+        "7": "Kamil Popiela / Sergei Nikiforov",
+        "1": "Noah O\u2019Clancy / Jake Breeler",
         "2": "Wes Furuta / Jesse Pickard",
         "4": "Sergii Shvets / Justin Justice",
         "3": "Michael Lopez / Dylan Lopez",
@@ -336,8 +338,6 @@
         "12": "Tyler King / Steven Serrano",
         "20": "Fedor Garin / Robart Page",
         "25": "Ethan Fernandez / Eddie Castellanos",
-        "1": "Noah O\u2019Clancy / Jake Breeler",
-        "7": "Kamil Popiela / Sergei Nikiforov",
         "8": "Eric Penningroth / Matthew Hidinger",
         "9": "Erik Willanger / Stuart Cornutt",
         "10": "Alex Chigas / Shelby Shirlock",
@@ -365,16 +365,16 @@
         "14": "Calista Chou / Alexis Malakhova",
         "22": "Kate Summers / Katelyn Tom",
         "3": "Megann Delgado / Kitty Wan",
+        "15": "Simone Augustine / Olivia Personeni",
+        "20": "Stesha Selsky / Natalie Swegler",
         "7": "Antoinette De la espriella / Paulina Akiona",
         "8": "Brittany Steffens / Wendy Bergstresser",
-        "10": "Lizzy Ostro / Corria Paul",
         "12": "Ariel Safai / Summer Tonsfeldt",
-        "15": "Simone Augustine / Olivia Personeni",
         "16": "Clara Hopkins / Tessa Weller",
+        "21": "Irina Meroi / Amira Desai",
+        "10": "Lizzy Ostro / Corria Paul",
         "18": "Lauren Miller / Cathryn Cheek",
         "19": "Julia Morales / Leah King",
-        "20": "Stesha Selsky / Natalie Swegler",
-        "21": "Irina Meroi / Amira Desai",
         "24": "Sophia Graham / Carly Baker"
       },
       "16845": {
@@ -466,12 +466,12 @@
         "19": "Carol Thach / Christina Zins",
         "6": "Yesenia Jacobo / Selina Chhay",
         "7": "Hannah Weitzenfeld / Maxine Cunningham",
+        "16": "Olga Plaksina / Alexandra Nekrasova",
+        "20": "Jackie Baza / Aleesha Garcia",
         "13": "Allison Hidinger / Ashtyn Huber",
         "14": "Amy Clark / Perrin York",
         "15": "Carla Manieri / Ligia Costa de Alencar Amaral Muniz Costa",
-        "16": "Olga Plaksina / Alexandra Nekrasova",
-        "17": "Anna Braff / Torcia Lee",
-        "20": "Jackie Baza / Aleesha Garcia"
+        "17": "Anna Braff / Torcia Lee"
       },
       "16854": {
         "7": "Kamil Popiela / Sergei Nikiforov",
@@ -486,17 +486,17 @@
         "12": "Tyler King / Steven Serrano",
         "20": "Fedor Garin / Robart Page",
         "25": "Ethan Fernandez / Eddie Castellanos",
+        "10": "Alex Chigas / Shelby Shirlock",
+        "19": "Robert Sonoda / Nick Tom",
+        "23": "Matt Wickesberg / Justin Woodward",
         "8": "Eric Penningroth / Matthew Hidinger",
         "9": "Erik Willanger / Stuart Cornutt",
-        "10": "Alex Chigas / Shelby Shirlock",
-        "11": "Chance Yuthasunthorn / Derek Rubiano",
         "14": "Brett Nilsson / Chris Kerfoot",
         "15": "Daniel Henson / Sammy Wong",
+        "21": "Bear reep / Ricky Tuckwell-Brown",
+        "11": "Chance Yuthasunthorn / Derek Rubiano",
         "16": "Miguel Cisneros / Michael Chien",
         "18": "Travis Kaufman / Jorge Pando",
-        "19": "Robert Sonoda / Nick Tom",
-        "21": "Bear reep / Ricky Tuckwell-Brown",
-        "23": "Matt Wickesberg / Justin Woodward",
         "24": "Michael Waltrip / Eli Bedford"
       },
       "16855": {
