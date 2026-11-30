@@ -210,7 +210,7 @@
         "team_seed": 7,
         "team_id": 137723,
         "match_team_id": 231610,
-        "finish": null
+        "finish": 7
       },
       "Selina Chhay": {
         "player_name": "Selina Chhay",
@@ -287,10 +287,10 @@
         "2": "Steve Friedman / Grant Friedman"
       },
       "17496": {
+        "4": "Xiao Deng / Trevor Deng",
         "1": "Lukas Roper / Jonathan Roper",
         "2": "Walker Williams / Mark Williams",
         "3": "Noa Stotsenberg / Jedidiah Stotsenberg",
-        "4": "Xiao Deng / Trevor Deng",
         "5": "Cameron Mirabal / Anthony Mirabal",
         "6": "Terry Arbaugh / Anderson Arbaugh",
         "7": "Jackson Smith / Tyler Smith",
@@ -433,11 +433,11 @@
         "2": "Steve Friedman / Grant Friedman"
       },
       "17496": {
-        "4": "Xiao Deng / Trevor Deng",
-        "1": "Lukas Roper / Jonathan Roper",
         "2": "Walker Williams / Mark Williams",
+        "1": "Lukas Roper / Jonathan Roper",
         "3": "Noa Stotsenberg / Jedidiah Stotsenberg",
         "5": "Cameron Mirabal / Anthony Mirabal",
+        "4": "Xiao Deng / Trevor Deng",
         "6": "Terry Arbaugh / Anderson Arbaugh",
         "7": "Jackson Smith / Tyler Smith",
         "8": "Tyson Lund / Graham Lund"
