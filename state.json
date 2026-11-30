@@ -230,16 +230,16 @@
     },
     "div_rosters": {
       "16845": {
-        "1": "Ava Vidueira / Carlos Vidueira",
-        "2": "Grace Kalasho / Ronny Kalasho",
-        "3": "Jose Avila / Adriana Avila",
+        "8": "Olivia Smith / Brandon Smith",
         "4": "David Kerdiles / Emma Kerdiles",
         "5": "Alessandra Cischke / Brad Cischke",
         "6": "Steve Mcniel / Isla McNiel",
-        "7": "Jonathan Lam / Lia Lam",
-        "8": "Olivia Smith / Brandon Smith",
-        "9": "Mark Kooiman / Luca Kooiman",
-        "10": "Declan Renfree / Adam Renfree"
+        "2": "Grace Kalasho / Ronny Kalasho",
+        "10": "Declan Renfree / Adam Renfree",
+        "1": "Ava Vidueira / Carlos Vidueira",
+        "7": "Lia Lam / Jonathan Lam",
+        "3": "Jose Avila / Adriana Avila",
+        "9": "Mark Kooiman / Luca Kooiman"
       },
       "16848": {
         "1": "Julie Harris / Savannah Harris",
@@ -392,8 +392,8 @@
       "16848": {
         "1": "Julie Harris / Savannah Harris",
         "2": "Dena Engel / Charlee Engel",
-        "3": "Melinda Albiston / Lilian Albiston",
         "4": "Sawyer Gratton / Kimberlee Gratton",
+        "3": "Melinda Albiston / Lilian Albiston",
         "5": "Neda Farahvash fashandi / Teesa Payan"
       },
       "16849": {
@@ -401,9 +401,7 @@
         "2": "Nakoa Fellows / Shane Fellows",
         "3": "Brooke Sattler / Erik Sattler",
         "4": "Erik Karlson / Jaya Karlson",
-        "5": "Adam White / Lola White",
         "6": "AJ Sweeten / Delaney Sweeten",
-        "7": "Tim McIntire / Harper McIntire",
         "8": "Jeremy Oms / Lyla Oms",
         "9": "Chad Willd / Sadie Willd"
       },
