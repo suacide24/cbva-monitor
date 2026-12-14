@@ -216,14 +216,14 @@
     },
     "url_watches": {
       "https://cbva.com/tournaments/4704/16636": {
-        "last_status": "closed",
-        "t_name": "Ocean Beach",
-        "div_name": "Men's A"
+        "last_status": "unknown",
+        "t_name": "",
+        "div_name": ""
       },
       "https://cbva.com/tournaments/4681/16569": {
-        "last_status": "closed",
-        "t_name": "Ocean Park",
-        "div_name": "Women's A"
+        "last_status": "unknown",
+        "t_name": "",
+        "div_name": ""
       }
     }
   }
