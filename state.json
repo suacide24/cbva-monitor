@@ -187,9 +187,9 @@
       "last_checked": "2026-12-13T11:53:52.863888"
     }
   },
-  "last_rating_check": "2026-12-19",
+  "last_rating_check": "2026-12-20",
   "tournament_day": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "notified": {},
     "playing": {}
   },
@@ -199,7 +199,7 @@
     "errors": []
   },
   "tournament_tracker": {
-    "city_last_checked": "2026-12-19",
+    "city_last_checked": "2026-12-20",
     "city_watches": {
       "rsua95@gmail.com:san diego": {
         "seen_tdivs": [
